@@ -30,9 +30,41 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+my_dict = {'b': 'banana', 'a': 'apple', 'c': 'cherry'}
+
+sorted_keys = dict(sorted(my_dict.items()))
+
+sorted_values = dict(sorted(my_dict.items(), key=lambda x: x[1]))
+
+print("Original Dictionary:", my_dict)
+print("Sorted by Keys:", sorted_keys)
+print("Sorted by Values:", sorted_values)
 
 ## Sample Output
-
+Original Dictionary: {'b': 'banana', 'a': 'apple', 'c': 'cherry'}
+Sorted by Keys: {'a': 'apple', 'b': 'banana', 'c': 'cherry'}
+Sorted by Values: {'a': 'apple', 'b': 'banana', 'c': 'cherry'}
 ## Result
+## **Ex: Dictionary – Sort a Dictionary by Keys and Values**
 
+### **Aim**
+
+To write a Python program that sorts a dictionary's keys and values in alphabetical order.
+
+### **Program**
+
+```
+my_dict = {'b': 'banana', 'a': 'apple', 'c': 'cherry'}sorted_keys = dict(sorted(my_dict.items()))sorted_values = dict(sorted(my_dict.items(), key=lambda x: x[1]))print("Original Dictionary:", my_dict)print("Sorted by Keys:", sorted_keys)print("Sorted by Values:", sorted_values)
+```
+
+### **Output**
+
+```
+Original Dictionary: {'b': 'banana', 'a': 'apple', 'c': 'cherry'}
+Sorted by Keys: {'a': 'apple', 'b': 'banana', 'c': 'cherry'}
+Sorted by Values: {'a': 'apple', 'b': 'banana', 'c': 'cherry'}
+```
+
+### **Result**
+
+Thus, the Python program to sort a dictionary by keys and values in alphabetical order was executed successfully, and the expected output was obtained.
